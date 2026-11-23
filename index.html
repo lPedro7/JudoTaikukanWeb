@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Judo Taikukan | Escuela de Judo en Palma y Sineu</title>
   <meta name="description"
-    content="¿Buscas artes marciales en Palma o Sineu? Descubre Judo Taikukan, escuela especializada en Judo en Mallorca dirigida por maestros nacionales. Consulta horarios y sedes.">
+    content="Escuela de judo en Palma y Sineu (Mallorca) con maestros nacionales. Judo infantil, para adultos y extraescolar en colegios. Consulta horarios y sedes.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="image" href="./logo.svg" fetchpriority="high">
@@ -202,7 +202,7 @@
       }
 
       .navlinks.open {
-        max-height: 400px;
+        max-height: 480px;
       }
 
       .navlinks a {
@@ -473,6 +473,146 @@
 
       .stamp {
         margin: 0 auto;
+      }
+    }
+
+    /* ---------- Monitores ---------- */
+    .team-subhead {
+      margin: 72px 0 28px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.85rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
+    }
+
+    .monitor-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .monitor {
+      border: 1px solid var(--line);
+      background: var(--paper-raised);
+      padding: 28px 20px 22px;
+      text-align: center;
+    }
+
+    .monitor .stamp-sm {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 18px;
+    }
+
+    .stamp-sm .n {
+      font-size: 1.2rem;
+    }
+
+    .stamp-sm .d {
+      font-size: 0.55rem;
+    }
+
+    .monitor-name {
+      font-family: "Archivo Black", sans-serif;
+      text-transform: uppercase;
+      color: var(--navy);
+      font-size: 1.05rem;
+      line-height: 1.25;
+    }
+
+    .monitor .sensei-title {
+      font-size: 0.75rem;
+      margin: 8px 0 0;
+    }
+
+    @media (max-width: 960px) {
+      .monitor-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .monitor-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* ---------- Colegios ---------- */
+    .schools-intro {
+      margin-top: 12px;
+      color: var(--ink-dim);
+      max-width: 60ch;
+    }
+
+    .schools-grid {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .school {
+      border: 1px solid var(--line);
+      background: var(--paper-raised);
+      padding: 28px 20px 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      text-align: center;
+    }
+
+    .school-logo {
+      height: 110px;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .school-logo img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .school {
+      height: 100%;
+      box-sizing: border-box;
+      text-decoration: none;
+      transition: border-color .2s, transform .2s;
+    }
+
+    .school:hover {
+      border-color: var(--red);
+      transform: translateY(-2px);
+    }
+
+    .school-name {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--navy);
+    }
+
+    @media (max-width: 960px) {
+      .schools-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 420px) {
+      .school-logo {
+        height: 80px;
       }
     }
 
@@ -907,10 +1047,85 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["LocalBusiness", "SportsActivityLocation"],
-      "@id": "https://judotaikukan.es/#palma",
+      "@type": "SportsOrganization",
+      "@id": "https://judotaikukan.es/#club",
       "name": "Judo Taikukan",
       "url": "https://judotaikukan.es/",
+      "logo": "https://judotaikukan.es/tkk.png",
+      "sport": "Judo",
+      "description": "Escuela de judo en Mallorca con sedes en Palma y Sineu y clases de judo extraescolar en colegios de Palma y Marratxí.",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Palma"
+        },
+        {
+          "@type": "City",
+          "name": "Sineu"
+        },
+        {
+          "@type": "City",
+          "name": "Marratxí"
+        }
+      ],
+      "member": [
+        {
+          "@type": "Person",
+          "name": "Miguel Ángel Bisquerra",
+          "jobTitle": "Maestro Nacional",
+          "description": "7º Dan de Judo"
+        },
+        {
+          "@type": "Person",
+          "name": "María Oliver",
+          "jobTitle": "Maestra Nacional",
+          "description": "4º Dan de Judo, Campeona de España Senior"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique García Langa",
+          "jobTitle": "Monitor Instructor",
+          "description": "3º Dan de Judo"
+        },
+        {
+          "@type": "Person",
+          "name": "Eva Laura Soler Roca",
+          "jobTitle": "Monitor Instructor",
+          "description": "2º Dan de Judo"
+        },
+        {
+          "@type": "Person",
+          "name": "Marta Pérez Soler",
+          "jobTitle": "Monitor Instructor",
+          "description": "2º Dan de Judo"
+        },
+        {
+          "@type": "Person",
+          "name": "Laura Pérez Soler",
+          "jobTitle": "Monitor Instructor",
+          "description": "1º Dan de Judo"
+        }
+      ],
+      "subOrganization": [
+        {
+          "@id": "https://judotaikukan.es/#palma"
+        },
+        {
+          "@id": "https://judotaikukan.es/#sineu"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100063772321179",
+        "https://www.facebook.com/profile.php?id=61566441115207",
+        "https://www.instagram.com/judotaikukan/",
+        "https://www.instagram.com/judotaikukan_sineu/"
+      ]
+    },
+    {
+      "@type": "SportsClub",
+      "@id": "https://judotaikukan.es/#palma",
+      "name": "Judo Taikukan",
+      "url": "https://judotaikukan.es/#sede-palma",
       "description": "Escuela de Judo en Palma dirigida por Miguel Ángel Bisquerra, 7º Dan y Maestro Nacional.",
       "image": [
         "https://judotaikukan.es/logo.svg",
@@ -933,7 +1148,10 @@
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Tuesday", "Thursday"],
+          "dayOfWeek": [
+            "Tuesday",
+            "Thursday"
+          ],
           "opens": "17:30",
           "closes": "21:00"
         }
@@ -947,10 +1165,24 @@
       "sameAs": [
         "https://www.instagram.com/judotaikukan/",
         "https://www.facebook.com/profile.php?id=100063772321179"
+      ],
+      "sport": "Judo",
+      "parentOrganization": {
+        "@id": "https://judotaikukan.es/#club"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Palma"
+        },
+        {
+          "@type": "City",
+          "name": "Marratxí"
+        }
       ]
     },
     {
-      "@type": ["LocalBusiness", "SportsActivityLocation"],
+      "@type": "SportsClub",
       "@id": "https://judotaikukan.es/#sineu",
       "name": "Judo Taikukan Sineu",
       "url": "https://judotaikukan.es/#sede-sineu",
@@ -976,21 +1208,29 @@
       "openingHoursSpecification": [
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Wednesday"],
+          "dayOfWeek": [
+            "Monday",
+            "Wednesday"
+          ],
           "opens": "18:00",
           "closes": "19:00",
           "description": "Niños y niñas hasta 13 años"
         },
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Wednesday"],
+          "dayOfWeek": [
+            "Monday",
+            "Wednesday"
+          ],
           "opens": "19:00",
           "closes": "21:00",
           "description": "Jóvenes y adultos desde 14 años"
         },
         {
           "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Friday"],
+          "dayOfWeek": [
+            "Friday"
+          ],
           "opens": "18:30",
           "closes": "20:00",
           "description": "Jóvenes y adultos desde 14 años"
@@ -1005,7 +1245,15 @@
       "sameAs": [
         "https://www.instagram.com/judotaikukan_sineu/",
         "https://www.facebook.com/profile.php?id=61566441115207"
-      ]
+      ],
+      "sport": "Judo",
+      "parentOrganization": {
+        "@id": "https://judotaikukan.es/#club"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Sineu"
+      }
     }
   ]
 }
@@ -1082,6 +1330,7 @@
         <li><a href="#sensei">Maestros</a></li>
         <li><a href="#galeria">Galería</a></li>
         <li><a href="#ubicacion">Sedes</a></li>
+        <li><a href="#colegios">Colegios</a></li>
         <li><a href="#faq">FAQ</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
@@ -1121,7 +1370,8 @@
         Sanagym de Palma, martes y jueves por la tarde, y en el Gimnàs Sineu, lunes,
         miércoles y viernes, en grupos adaptados a cada edad y nivel. Una escuela donde
         la técnica, el respeto y la tradición del judo conviven con un aprendizaje
-        práctico y cercano.
+        práctico y cercano. También llevamos el <strong>judo extraescolar</strong> a
+        colegios de Palma y Marratxí.
       </p>
     </div>
   </section>
@@ -1154,7 +1404,7 @@
           <div class="group">
             <h3>Adultos</h3>
             <p class="group-desc">Judo para adultos, desde iniciación hasta perfeccionamiento técnico. Condición física,
-              self-defense y tradición sobre el tatami.</p>
+              defensa personal y tradición sobre el tatami.</p>
           </div>
           <div class="time">19:30 – 21:00</div>
         </div>
@@ -1174,7 +1424,7 @@
           <div class="group">
             <h3>Jóvenes y adultos (desde 14 años)</h3>
             <p class="group-desc">Judo para jóvenes y adultos, desde iniciación hasta perfeccionamiento técnico.
-              Condición física, self-defense y tradición sobre el tatami.</p>
+              Condición física, defensa personal y tradición sobre el tatami.</p>
           </div>
           <div class="time">L y X · 19:00 – 21:00<br>V · 18:30 – 20:00</div>
         </div>
@@ -1187,7 +1437,7 @@
     <div class="wrap">
       <div class="head">
         <p class="eyebrow">Al frente del dojo</p>
-        <h2>Los maestros</h2>
+        <h2>Maestros y monitores</h2>
       </div>
       <div class="sensei-grid">
         <div class="sensei">
@@ -1213,6 +1463,42 @@
             <p class="sensei-desc">Dirige la sede de Sineu (Gimnàs Sineu), transmitiendo técnica, esfuerzo y pasión por
               el judo.</p>
           </div>
+        </div>
+      </div>
+
+      <h3 class="team-subhead">Monitores</h3>
+      <div class="monitor-grid">
+        <div class="monitor">
+          <div class="stamp stamp-sm">
+            <span class="n">3º</span>
+            <span class="d">DAN</span>
+          </div>
+          <div class="monitor-name">Enrique García Langa</div>
+          <div class="sensei-title">3º Dan · Monitor Instructor</div>
+        </div>
+        <div class="monitor">
+          <div class="stamp stamp-sm">
+            <span class="n">2º</span>
+            <span class="d">DAN</span>
+          </div>
+          <div class="monitor-name">Eva Laura Soler Roca</div>
+          <div class="sensei-title">2º Dan · Monitor Instructor</div>
+        </div>
+        <div class="monitor">
+          <div class="stamp stamp-sm">
+            <span class="n">2º</span>
+            <span class="d">DAN</span>
+          </div>
+          <div class="monitor-name">Marta Pérez Soler</div>
+          <div class="sensei-title">2º Dan · Monitor Instructor</div>
+        </div>
+        <div class="monitor">
+          <div class="stamp stamp-sm">
+            <span class="n">1º</span>
+            <span class="d">DAN</span>
+          </div>
+          <div class="monitor-name">Laura Pérez Soler</div>
+          <div class="sensei-title">1º Dan · Monitor Instructor</div>
         </div>
       </div>
     </div>
@@ -1262,7 +1548,7 @@
         <h2>Sedes</h2>
       </div>
       <div class="loc-grid">
-        <div class="loc-card">
+        <div class="loc-card" id="sede-palma">
           <p class="loc-city">Palma</p>
           <div class="addr-big">
             Gimnasio Sanagym<br>
@@ -1281,7 +1567,7 @@
         </iframe>
       </div>
       <div class="loc-grid venue-block">
-        <div class="loc-card">
+        <div class="loc-card" id="sede-sineu">
           <p class="loc-city">Sineu</p>
           <div class="addr-big">
             Gimnàs Sineu<br>
@@ -1299,6 +1585,46 @@
           src="https://www.google.com/maps?q=Carrer+de+Llevant+56+07510+Sineu+Illes+Balears&output=embed">
         </iframe>
       </div>
+    </div>
+  </section>
+
+  <section id="colegios">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">Judo en la escuela</p>
+        <h2>Colegios</h2>
+        <p class="schools-intro">Además de nuestras sedes, impartimos <strong>judo extraescolar</strong> en colegios de
+          Palma y Marratxí: clases adaptadas a cada edad dentro del propio centro educativo.</p>
+      </div>
+      <ul class="schools-grid">
+        <li><a class="school" href="https://www.aulabalear.org/" target="_blank" rel="noopener">
+          <div class="school-logo">
+            <img src="./img/colegioAulaBalear.webp" alt="Logotipo de Aula Balear" loading="lazy" width="153"
+              height="117">
+          </div>
+          <span class="school-name">Aula Balear</span>
+        </a></li>
+        <li><a class="school" href="https://madrealberta.com/" target="_blank" rel="noopener">
+          <div class="school-logo">
+            <img src="./img/colegioMadreAlberta.webp" alt="Logotipo del Colegio Madre Alberta" loading="lazy"
+              width="549" height="183">
+          </div>
+          <span class="school-name">Colegio Madre Alberta</span>
+        </a></li>
+        <li><a class="school" href="https://www.colegiomontesion.es/" target="_blank" rel="noopener">
+          <div class="school-logo">
+            <img src="./img/colegioMontesion.webp" alt="Escudo del Colegio Montesión" loading="lazy" width="155"
+              height="182">
+          </div>
+          <span class="school-name">Colegio Montesión</span>
+        </a></li>
+        <li><a class="school" href="https://esliceu.cat/" target="_blank" rel="noopener">
+          <div class="school-logo">
+            <img src="./img/colegioEsLiceu.webp" alt="Logotipo de Es Liceu" loading="lazy" width="600" height="334">
+          </div>
+          <span class="school-name">Es Liceu</span>
+        </a></li>
+      </ul>
     </div>
   </section>
 
